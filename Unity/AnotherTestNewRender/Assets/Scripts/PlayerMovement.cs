@@ -57,11 +57,27 @@ public class PlayerMovement : MonoBehaviour
         if (grounded)
         {
             rb.linearDamping = groundDrag;
+            animator.SetBool("IsGrounded",true);
+            
+
         }
         else
         {
             rb.linearDamping = 0;
+            animator.SetBool("IsGrounded",false);
         }    
+
+        if(animator.GetFloat("Speed") == 0)
+        {
+            animator.SetBool("IsMoving",false);
+        }
+
+        if(animator.GetBool("IsGrounded") == false)
+        {
+            animator.SetBool("IsJumping",false);
+        }
+
+
 
     }
         
@@ -84,6 +100,8 @@ public class PlayerMovement : MonoBehaviour
             readyToJump = false;
 
             Jump();
+            animator.SetBool("IsGrounded",false);
+            
 
             Invoke(nameof(ResetJump), jumpCooldown);
         }
@@ -93,7 +111,7 @@ public class PlayerMovement : MonoBehaviour
     {
         // calculate movement direction
         moveDirection = Orientation.forward * verticalInput + Orientation.right * horizontalInput;
-
+        animator.SetBool("IsMoving",true);
         // on ground
         if (grounded)
         {
@@ -105,6 +123,8 @@ public class PlayerMovement : MonoBehaviour
         {
             rb.AddForce(moveDirection.normalized * moveSpeed * 10f * airMultiplier, ForceMode.Force);
         }
+
+
     }
 
     void SpeedControl()
@@ -126,12 +146,10 @@ public class PlayerMovement : MonoBehaviour
         rb.linearVelocity = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
 
         rb.AddForce(transform.up * jumpForce, ForceMode.Impulse);
-
         animator.SetBool("IsJumping",true);
     }
     void ResetJump()
     {
         readyToJump = true;
-        animator.SetBool("IsJumping",false);
     }
 }
