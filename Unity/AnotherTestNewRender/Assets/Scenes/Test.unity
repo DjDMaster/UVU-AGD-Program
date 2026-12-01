@@ -3567,6 +3567,7 @@ GameObject:
   - component: {fileID: 1338214731}
   - component: {fileID: 1338214732}
   - component: {fileID: 1338214733}
+  - component: {fileID: 1338214734}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -3677,6 +3678,20 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   prompt: {fileID: 625505561}
+--- !u!114 &1338214734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1338214728}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64fd23d45e9c4a242a84748a95f5a959, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
+  rb: {fileID: 1338214730}
+  animator: {fileID: 2017906231}
 --- !u!1 &1345579916 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1378593938789068077, guid: bf870392be918d8498f7aa3a760d9308, type: 3}

@@ -58,8 +58,6 @@ public class PlayerMovement : MonoBehaviour
         {
             rb.linearDamping = groundDrag;
             animator.SetBool("IsGrounded",true);
-            
-
         }
         else
         {
@@ -76,9 +74,6 @@ public class PlayerMovement : MonoBehaviour
         {
             animator.SetBool("IsJumping",false);
         }
-
-
-
     }
         
 
