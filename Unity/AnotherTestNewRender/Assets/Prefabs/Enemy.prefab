@@ -119,7 +119,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ad84b3721519bd54b973f51eb2deb7db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  Health: 20
+  Health: 10
+  deathEffect: {fileID: 8884371268655795233, guid: 20fda529c996a334da7fd65b48ea40df, type: 3}
+  experienceManager: {fileID: 0}
 --- !u!114 &4181401702677862571
 MonoBehaviour:
   m_ObjectHideFlags: 0

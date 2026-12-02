@@ -1,30 +1,45 @@
+
 using UnityEngine;
 
 public class Attack : MonoBehaviour
 {
-    private Animator anim;
     [SerializeField] private Collider weaponCollider;
     [SerializeField] private Animator animator;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
 
-    // Update is called once per frame
-    void Update()
+    private bool isAttacking = false;
+
+    void Start()
     {
-        if (Input.GetMouseButtonDown(0))
-            {
-                animator.SetBool("IsAttacking",true);
-                animator.Play("StandingAttack");
-                animator.SetBool("IsAttacking",false);
-            }
+        // Make sure the weapon cannot damage enemies outside attacks
+        weaponCollider.enabled = false;
     }
 
+    void Update()
+    {
+        if (Input.GetMouseButtonDown(0) && !isAttacking)
+        {
+            isAttacking = true;
+            animator.SetBool("IsAttacking", true);
+        }
+    }
+
+    // Called by an Animation Event when the axe swing begins
     public void EnableWeaponCollider()
     {
         weaponCollider.enabled = true;
     }
 
+    // Called by an Animation Event when the axe swing ends
     public void DisableWeaponCollider()
     {
         weaponCollider.enabled = false;
+    }
+
+    // Called by an Animation Event at the END of the attack animation
+    public void AttackFinished()
+    {
+        weaponCollider.enabled = false;
+        animator.SetBool("IsAttacking", false);
+        isAttacking = false;
     }
 }
