@@ -6,6 +6,8 @@ public class Attack : MonoBehaviour
     [SerializeField] private Collider weaponCollider;
     [SerializeField] private Animator animator;
 
+    [SerializeField] private ParticleSystem slash;
+
     private bool isAttacking = false;
 
     void Start()
@@ -20,6 +22,7 @@ public class Attack : MonoBehaviour
         {
             isAttacking = true;
             animator.SetBool("IsAttacking", true);
+            //Instantiate(slash, transform.position, Quaternion.identity);
         }
     }
 

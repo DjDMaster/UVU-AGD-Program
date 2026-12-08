@@ -25,6 +25,15 @@ public class EnemyHealth : MonoBehaviour
         Health -= damage;
         Debug.Log(Health);
 
+                if (deathEffect != null)
+        {
+            Instantiate(
+                deathEffect,
+                transform.position,
+                Quaternion.identity
+            );
+        }
+
         if (Health <= 0)
         {
             Die();
@@ -38,14 +47,14 @@ public class EnemyHealth : MonoBehaviour
         isDead = true;
 
         // Spawn particle effect at enemy location
-        if (deathEffect != null)
-        {
-            Instantiate(
-                deathEffect,
-                transform.position,
-                Quaternion.identity
-            );
-        }
+        //if (deathEffect != null)
+        //{
+        //    Instantiate(
+        //        deathEffect,
+        //        transform.position,
+        //        Quaternion.identity
+        //    );
+        //}
 
         Debug.Log("The pain... make it stop");
 
