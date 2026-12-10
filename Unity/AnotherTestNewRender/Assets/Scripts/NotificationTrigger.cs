@@ -12,7 +12,18 @@ public class NotificationTrigger : MonoBehaviour
                 NotificationManager.Instance.ShowNotification(notificationData);
             }
             gameObject.SetActive(false);
+
             // Optional: Destroy(gameObject); for one-time triggers
+        }
+    }
+
+    public void DisplayNotification()
+    {
+        NotificationManager.Instance.ShowNotification(notificationData);
+    
+        if (gameObject.CompareTag("Collectable"))
+        {
+            Destroy(gameObject);
         }
     }
 }

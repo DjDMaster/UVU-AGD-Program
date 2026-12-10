@@ -4,11 +4,18 @@ using UnityEngine;
 public class EnemyHealth : MonoBehaviour
 {
     [SerializeField] private float Health = 100f;
+    [SerializeField] private int EXP = 10;
+
+    [SerializeField] private int Gold = 10;
 
     [Header("Death Effects")]
     [SerializeField] private ParticleSystem deathEffect;
+    
+    private NotificationTrigger Notification;
 
     public ExperienceManager experienceManager;
+
+    public GoldManager goldManager;
 
     private bool isDead = false;
 
@@ -16,6 +23,8 @@ public class EnemyHealth : MonoBehaviour
     {
         experienceManager = GameObject.Find("ExperienceBar")
             .GetComponent<ExperienceManager>();
+        Notification = GetComponent<NotificationTrigger>();
+        goldManager = GameObject.Find("GoldText").GetComponent<GoldManager>();
     }
 
     public void TakeDamage(float damage)
@@ -58,8 +67,14 @@ public class EnemyHealth : MonoBehaviour
 
         Debug.Log("The pain... make it stop");
 
-        experienceManager.AddExperience(50);
+        experienceManager.AddExperience(EXP);
+        goldManager.AddGold(Gold);
 
         Destroy(gameObject);
+
+        if (Notification != null)
+        {
+            Notification.DisplayNotification();
+        }
     }
 }

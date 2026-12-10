@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f916ed527b7a29040bf08f4416600191, type: 3}
-  m_Name: NotificationSO
+  m_Name: 10 Gold
   m_EditorClassIdentifier: Assembly-CSharp::NotificationSO
-  _message: 200 Gold Collected
+  _message: 10 Gold Collected
   _displayDuration: 3
   _fadeDuration: 1

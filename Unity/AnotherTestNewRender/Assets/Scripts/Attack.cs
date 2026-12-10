@@ -20,6 +20,7 @@ public class Attack : MonoBehaviour
     {
         if (Input.GetMouseButtonDown(0) && !isAttacking)
         {
+            EnableWeaponCollider();
             isAttacking = true;
             animator.SetBool("IsAttacking", true);
             //Instantiate(slash, transform.position, Quaternion.identity);
@@ -41,6 +42,7 @@ public class Attack : MonoBehaviour
     // Called by an Animation Event at the END of the attack animation
     public void AttackFinished()
     {
+        DisableWeaponCollider();
         weaponCollider.enabled = false;
         animator.SetBool("IsAttacking", false);
         isAttacking = false;

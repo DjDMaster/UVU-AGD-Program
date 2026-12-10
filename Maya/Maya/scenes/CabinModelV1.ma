@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: CabinModelV1.ma
-//Last modified: Fri, Dec 04, 2026 06:26:01 PM
+//Last modified: Tue, Dec 08, 2026 07:59:07 PM
 //Codeset: 1252
 file -rdi 1 -ns "FrontWall" -rfn "FrontWallRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/FrontWall.ma";
 file -rdi 1 -ns "LeftWall1" -rfn "LeftWallRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/LeftWall.ma";
@@ -13,6 +13,9 @@ file -rdi 1 -ns "Chair" -rfn "ChairRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djd
 file -rdi 1 -ns "Table" -rfn "TableRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/Table.ma";
 file -rdi 1 -ns "HandcarvedBear" -rfn "HandcarvedBearRN" -op "v=0;" -typ "mayaAscii"
 		 "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/HandcarvedBear.ma";
+file -rdi 1 -ns "CabinFloor" -rfn "CabinFloorRN" -op "v=0;" -typ "mayaAscii"
+		 "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/CabinFloor.ma";
+file -rdi 1 -ns "Cabinets" -rfn "CabinetsRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/Cabinets.ma";
 file -r -ns "FrontWall" -dr 1 -rfn "FrontWallRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/FrontWall.ma";
 file -r -ns "LeftWall1" -dr 1 -rfn "LeftWallRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/LeftWall.ma";
 file -r -ns "RightWall" -dr 1 -rfn "RightWallRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/RightWall.ma";
@@ -23,28 +26,29 @@ file -r -ns "Chair" -dr 1 -rfn "ChairRN" -op "v=0;" -typ "mayaAscii" "C:/Users/d
 file -r -ns "Table" -dr 1 -rfn "TableRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/Table.ma";
 file -r -ns "HandcarvedBear" -dr 1 -rfn "HandcarvedBearRN" -op "v=0;" -typ "mayaAscii"
 		 "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/HandcarvedBear.ma";
+file -r -ns "CabinFloor" -dr 1 -rfn "CabinFloorRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/CabinFloor.ma";
+file -r -ns "Cabinets" -dr 1 -rfn "CabinetsRN" -op "v=0;" -typ "mayaAscii" "C:/Users/djdma/Github/AGD-Program/UVU-AGD-Program/Maya/Maya//scenes/CabinAssets/Cabinets.ma";
 requires maya "2026";
 requires "stereoCamera" "10.0";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" -nodeType "aiImagerDenoiserOidn"
 		 "mtoa" "5.5.4.2";
-requires "stereoCamera" "10.0";
 currentUnit -l centimeter -a degree -t film;
 fileInfo "application" "maya";
 fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202510291147-60ec9eda33";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26200)";
-fileInfo "UUID" "9ED8BBDE-48C4-15D4-51B2-7E932D3B6C6E";
+fileInfo "UUID" "E5F259CA-4A76-8F89-E946-899D792907FB";
 createNode transform -s -n "persp";
 	rename -uid "0C047928-40DA-30AC-F1B8-7280C473A6AE";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 0.91702086295327745 7.9199666748157522 -12.88320950812054 ;
-	setAttr ".r" -type "double3" 337.4616472841912 -313.00000000018395 2.3317905641012818e-15 ;
+	setAttr ".t" -type "double3" -22.262315859529135 37.646434536318807 -11.841998723930345 ;
+	setAttr ".r" -type "double3" 300.861647284154 -450.2000000001546 -9.1599974826149293e-13 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "508497C8-48C8-05E5-3A9E-449183E83190";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 9.5189376158306533;
+	setAttr ".coi" 49.821950568869049;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -301,58 +305,6 @@ createNode mesh -n "FrontDoorShape" -p "FrontDoor";
 		8.4429731 -0.33311549 -2.5 0 -0.33311549 2.5 0 -0.33311549;
 createNode transform -n "IndoorAssets";
 	rename -uid "D5F1CC70-4430-F4DD-D7BE-56AD50FAE930";
-createNode transform -n "Floor" -p "IndoorAssets";
-	rename -uid "8950F175-439B-2449-308B-50A47C8B4DD7";
-	setAttr ".t" -type "double3" 0 0 -8 ;
-	setAttr ".s" -type "double3" 24.018247048197207 1 24.018247048197207 ;
-createNode mesh -n "FloorShape" -p "Floor";
-	rename -uid "65C4C6A9-447A-BCEC-E372-628C4C539796";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 121 ".pt[0:120]" -type "float3"  1.4432899e-15 0 0.32077059 
-		1.4432899e-15 0 0.32077059 1.4432899e-15 0 0.32077059 7.2164497e-16 0 0.32077059 
-		3.6082248e-16 0 0.32077059 0 0 0.32077059 -3.6082248e-16 0 0.32077059 -7.2164497e-16 
-		0 0.32077059 -1.4432899e-15 0 0.32077059 -1.4432899e-15 0 0.32077059 -1.4432899e-15 
-		0 0.32077059 1.4432899e-15 0 0.25661647 1.4432899e-15 0 0.25661647 1.4432899e-15 
-		0 0.25661647 7.2164497e-16 0 0.25661647 3.6082248e-16 0 0.25661647 0 0 0.25661647 
-		-3.6082248e-16 0 0.25661647 -7.2164497e-16 0 0.25661647 -1.4432899e-15 0 0.25661647 
-		-1.4432899e-15 0 0.25661647 -1.4432899e-15 0 0.25661647 1.4432899e-15 0 0.19246241 
-		1.4432899e-15 0 0.19246241 1.4432899e-15 0 0.19246241 7.2164497e-16 0 0.19246241 
-		3.6082248e-16 0 0.19246241 0 0 0.19246241 -3.6082248e-16 0 0.19246241 -7.2164497e-16 
-		0 0.19246241 -1.4432899e-15 0 0.19246241 -1.4432899e-15 0 0.19246241 -1.4432899e-15 
-		0 0.19246241 1.4432899e-15 0 0.12830824 1.4432899e-15 0 0.12830824 1.4432899e-15 
-		0 0.12830824 7.2164497e-16 0 0.12830824 3.6082248e-16 0 0.12830824 0 0 0.12830824 
-		-3.6082248e-16 0 0.12830824 -7.2164497e-16 0 0.12830824 -1.4432899e-15 0 0.12830824 
-		-1.4432899e-15 0 0.12830824 -1.4432899e-15 0 0.12830824 1.4432899e-15 0 0.064154118 
-		1.4432899e-15 0 0.064154118 1.4432899e-15 0 0.064154118 7.2164497e-16 0 0.064154118 
-		3.6082248e-16 0 0.064154118 0 0 0.064154118 -3.6082248e-16 0 0.064154118 -7.2164497e-16 
-		0 0.064154118 -1.4432899e-15 0 0.064154118 -1.4432899e-15 0 0.064154118 -1.4432899e-15 
-		0 0.064154118 1.4432899e-15 0 0 1.4432899e-15 0 0 1.4432899e-15 0 0 7.2164497e-16 
-		0 0 3.6082248e-16 0 0 0 0 0 -3.6082248e-16 0 0 -7.2164497e-16 0 0 -1.4432899e-15 
-		0 0 -1.4432899e-15 0 0 -1.4432899e-15 0 0 1.4432899e-15 0 -0.064154133 1.4432899e-15 
-		0 -0.064154133 1.4432899e-15 0 -0.064154133 7.2164497e-16 0 -0.064154133 3.6082248e-16 
-		0 -0.064154133 0 0 -0.064154133 -3.6082248e-16 0 -0.064154133 -7.2164497e-16 0 -0.064154133 
-		-1.4432899e-15 0 -0.064154133 -1.4432899e-15 0 -0.064154133 -1.4432899e-15 0 -0.064154133 
-		1.4432899e-15 0 -0.12830824 1.4432899e-15 0 -0.12830824 1.4432899e-15 0 -0.12830824 
-		7.2164497e-16 0 -0.12830824 3.6082248e-16 0 -0.12830824 0 0 -0.12830824 -3.6082248e-16 
-		0 -0.12830824 -7.2164497e-16 0 -0.12830824 -1.4432899e-15 0 -0.12830824 -1.4432899e-15 
-		0 -0.12830824 -1.4432899e-15 0 -0.12830824 1.4432899e-15 0 -0.19246241 1.4432899e-15 
-		0 -0.19246241 1.4432899e-15 0 -0.19246241 7.2164497e-16 0 -0.19246241 3.6082248e-16 
-		0 -0.19246241 0 0 -0.19246241 -3.6082248e-16 0 -0.19246241 -7.2164497e-16 0 -0.19246241 
-		-1.4432899e-15 0 -0.19246241 -1.4432899e-15 0 -0.19246241 -1.4432899e-15 0 -0.19246241 
-		1.4432899e-15 0 -0.25661647 1.4432899e-15 0 -0.25661647 1.4432899e-15 0 -0.25661647 
-		7.2164497e-16 0 -0.25661647 3.6082248e-16 0 -0.25661647 0 0 -0.25661647 -3.6082248e-16 
-		0 -0.25661647 -7.2164497e-16 0 -0.25661647 -1.4432899e-15 0 -0.25661647 -1.4432899e-15 
-		0 -0.25661647 -1.4432899e-15 0 -0.25661647 1.4432899e-15 0 -0.32077059 1.4432899e-15 
-		0 -0.32077059 1.4432899e-15 0 -0.32077059 7.2164497e-16 0 -0.32077059 3.6082248e-16 
-		0 -0.32077059 0 0 -0.32077059 -3.6082248e-16 0 -0.32077059 -7.2164497e-16 0 -0.32077059 
-		-1.4432899e-15 0 -0.32077059 -1.4432899e-15 0 -0.32077059 -1.4432899e-15 0 -0.32077059;
 createNode transform -n "BackDoor" -p "IndoorAssets";
 	rename -uid "BD6D5E1F-435E-CD77-A566-0F9DC6121B1E";
 	setAttr ".t" -type "double3" 7 0 -28 ;
@@ -553,23 +505,6 @@ createNode mesh -n "Cabniets_Sink_Shape" -p "Cabniets_Sink_";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
-createNode transform -n "Cabinets" -p "Kitchen";
-	rename -uid "201402C3-451F-E4C6-E917-759E7F335CCA";
-	setAttr ".t" -type "double3" 2 0 -10 ;
-createNode mesh -n "CabinetsShape" -p "Cabinets";
-	rename -uid "30DF0F8E-4DE1-7B02-0A9A-5EA22756C696";
-	setAttr -k off ".v";
-	setAttr ".vir" yes;
-	setAttr ".vif" yes;
-	setAttr ".pv" -type "double2" 0.5 0.375 ;
-	setAttr ".uvst[0].uvsn" -type "string" "map1";
-	setAttr ".cuvs" -type "string" "map1";
-	setAttr ".dcc" -type "string" "Ambient+Diffuse";
-	setAttr ".covm[0]"  0 1 1;
-	setAttr ".cdvm[0]"  0 1 1;
-	setAttr -s 8 ".pt[0:7]" -type "float3"  -1.5 0.5 3.4999998 0.5 0.5 
-		3.4999998 -1.5 2.5 3.4999998 0.5 2.5 3.4999998 -1.5 2.5 -3.5 0.5 2.5 -3.5 -1.5 0.5 
-		-3.5 0.5 0.5 -3.5;
 createNode transform -n "Fridge" -p "Kitchen";
 	rename -uid "417A70E7-47D6-6693-0855-F9A5910A8DBB";
 	setAttr ".t" -type "double3" 9.9999999999999982 2.6645352591003757e-15 -17 ;
@@ -1056,34 +991,28 @@ createNode transform -n "Fireplace";
 	setAttr ".rp" -type "double3" -4.7108339071273813 2.0983583927154541 -6.2172489379008766e-15 ;
 	setAttr ".sp" -type "double3" -4.7108339071273813 2.0983583927154541 -6.2172489379008766e-15 ;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "74E1006D-45EE-75A7-61E3-92B17D396989";
-	setAttr -s 67 ".lnk";
-	setAttr -s 67 ".slnk";
+	rename -uid "2A906DE7-4DAA-E7D8-C017-12892CC74EE7";
+	setAttr -s 68 ".lnk";
+	setAttr -s 68 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "56713A76-4B6B-A8A1-27BB-77BFF675E262";
+	rename -uid "DA7B09AB-4E05-6A52-9BE7-069CA9E70009";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "C4E3CFDF-4186-4557-AD64-D79EEC81293B";
+	rename -uid "372E968A-4BBB-002C-1739-BFA8F3DA1B67";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "406B6D04-4E38-7B9A-CF14-64AA88692544";
+	rename -uid "14E45149-4C51-643A-B9E5-DD8DD915A749";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "620FBF20-454C-8291-4453-49991E641E67";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "0AED0333-4D8B-4064-A499-44AE170E696F";
+	rename -uid "123D5334-461E-DD8C-150E-F391BF60CD4D";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "633E09CF-4C3F-B096-75F3-10B1578EE3F1";
 	setAttr ".g" yes;
 createNode polyCube -n "polyCube1";
 	rename -uid "99C03A41-4057-AA54-22A8-BD9185C420DC";
 	setAttr ".cuv" 4;
-createNode polyPlane -n "polyPlane1";
-	rename -uid "B9218735-4FE7-EC23-EFAE-C28ED191F69C";
-	setAttr ".cuv" 2;
 createNode polyCube -n "polyCube4";
 	rename -uid "538F1BAB-46A4-5024-22B6-88A2A0850B55";
-	setAttr ".cuv" 4;
-createNode polyCube -n "polyCube7";
-	rename -uid "55B3551A-4721-4EA1-710E-ADBC67BFB074";
 	setAttr ".cuv" 4;
 createNode polyCube -n "polyCube8";
 	rename -uid "1F980026-4926-AE16-F414-E2AC243D0519";
@@ -1368,9 +1297,9 @@ createNode reference -n "FireplaceRN";
 		2 "|Fireplace|Fireplace1:Grate|Fireplace1:LegFL|Fireplace1:LegFLShape" "pt[0:7]" 
 		" -s 8 -type \"float3\" -6.73504639999999988 1.22014080000000003 0.59096408 -7.73504639999999988 1.22014080000000003 0.40903592 -6.73504639999999988 1.08975890000000009 0.32472366000000003 -7.73504639999999988 1.08975890000000009 0.14279544 -6.85204319999999978 1.08975890000000009 1.32472370000000006 -7.85204319999999978 1.08975890000000009 1.14279540000000002 -6.85204319999999978 1.22014080000000003 1.5909641000000001 -7.85204319999999978 1.22014080000000003 1.4090358999999999"
 		
-		3 "Fireplace1:polyTweakUV4.output" "|Fireplace|Fireplace1:Grate|Fireplace1:GrateTop|Fireplace1:GrateTopShape.inMesh" 
-		""
 		3 "Fireplace1:polyTweakUV3.output" "|Fireplace|Fireplace1:IndoorAssets|Fireplace1:Fireplace|Fireplace1:FireplaceShape.inMesh" 
+		""
+		3 "Fireplace1:polyTweakUV4.output" "|Fireplace|Fireplace1:Grate|Fireplace1:GrateTop|Fireplace1:GrateTopShape.inMesh" 
 		""
 		5 4 "FireplaceRN" "|Fireplace|Fireplace1:IndoorAssets|Fireplace1:Fireplace|Fireplace1:FireplaceShape.inMesh" 
 		"FireplaceRN.placeHolderList[1]" ""
@@ -1472,6 +1401,20 @@ createNode reference -n "HandcarvedBearRN";
 		2 "|HandcarvedBear:BearV4Final" "scale" " -type \"double3\" 1 1 1";
 	setAttr ".ptag" -type "string" "";
 lockNode -l 1 ;
+createNode reference -n "CabinFloorRN";
+	rename -uid "F36B8FCE-4696-E6CA-517C-D59FB85507F3";
+	setAttr ".ed" -type "dataReferenceEdits" 
+		"CabinFloorRN"
+		"CabinFloorRN" 0
+		"CabinFloorRN" 1
+		0 "|CabinFloor:Floor" "|IndoorAssets" "-s -r ";
+lockNode -l 1 ;
+createNode reference -n "CabinetsRN";
+	rename -uid "9614A3C3-45A4-FB2A-BDF6-51A7AE31A2EC";
+	setAttr ".ed" -type "dataReferenceEdits" 
+		"CabinetsRN"
+		"CabinetsRN" 1
+		0 "|Cabinets1:Cabinets" "|IndoorAssets|Kitchen" "-s -r ";
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -1490,7 +1433,7 @@ select -ne :renderPartition;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 67 ".st";
+	setAttr -s 68 ".st";
 	setAttr -cb on ".an";
 	setAttr -cb on ".pt";
 select -ne :renderGlobalsList1;
@@ -1503,7 +1446,7 @@ select -ne :defaultShaderList1;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 39 ".s";
+	setAttr -s 40 ".s";
 select -ne :postProcessList1;
 	setAttr -k on ".cch";
 	setAttr -cb on ".ihi";
@@ -1511,11 +1454,11 @@ select -ne :postProcessList1;
 	setAttr -cb on ".bnm";
 	setAttr -s 2 ".p";
 select -ne :defaultRenderUtilityList1;
-	setAttr -s 130 ".u";
+	setAttr -s 136 ".u";
 select -ne :defaultRenderingList1;
-	setAttr -s 10 ".r";
+	setAttr -s 11 ".r";
 select -ne :defaultTextureList1;
-	setAttr -s 114 ".tx";
+	setAttr -s 119 ".tx";
 select -ne :standardSurface1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
@@ -1527,7 +1470,7 @@ select -ne :initialShadingGroup;
 	setAttr -cb on ".ihi";
 	setAttr -av -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr -s 25 ".dsm";
+	setAttr -s 24 ".dsm";
 	setAttr -k on ".mwc";
 	setAttr -cb on ".an";
 	setAttr -cb on ".il";
@@ -1549,6 +1492,7 @@ select -ne :initialParticleSE;
 	setAttr -cb on ".fo";
 	setAttr -cb on ".epo";
 	setAttr ".ro" yes;
+select -ne :initialMaterialInfo;
 select -ne :defaultRenderGlobals;
 	addAttr -ci true -h true -sn "dss" -ln "defaultSurfaceShader" -dt "string";
 	setAttr ".ren" -type "string" "arnold";
@@ -1599,10 +1543,8 @@ connectAttr "FireplaceRN.phl[4]" "transformGeometry2.ig";
 connectAttr "polyCube8.out" "OutdoorStairShape1.i";
 connectAttr "polyCube9.out" "OutdoorPorchShape.i";
 connectAttr "polyCube11.out" "FrontDoorShape.i";
-connectAttr "polyPlane1.out" "FloorShape.i";
 connectAttr "polyCube1.out" "LeftWallShape.i";
 connectAttr "polyCube4.out" "PartitionWallShape.i";
-connectAttr "polyCube7.out" "CabinetsShape.i";
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "shadowLink" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
@@ -1614,9 +1556,7 @@ connectAttr "TableRN.phl[2]" "polyTweak1.ip";
 connectAttr "polyTweak1.out" "transformGeometry3.ig";
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 connectAttr "LeftWallShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "FloorShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "PartitionWallShape.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "CabinetsShape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "Cabniets_Sink_Shape.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "CabinentsShape2.iog" ":initialShadingGroup.dsm" -na;
 connectAttr "FridgeShape.iog" ":initialShadingGroup.dsm" -na;

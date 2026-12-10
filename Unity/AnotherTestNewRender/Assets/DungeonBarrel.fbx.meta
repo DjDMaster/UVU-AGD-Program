@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: c68efd17f9be81b4ca983a335626978c
+guid: a3fef93f196d9e14dae77041a22e6518
 ModelImporter:
   serializedVersion: 24501
   internalIDToNameTable: []
@@ -7,23 +7,8 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: BarrelMat
-    second: {fileID: 2100000, guid: 9a7135d6e7914324d8e076001d7426dc, type: 2}
-  - first:
-      type: UnityEngine:Texture2D
-      assembly: UnityEngine.CoreModule
-      name: DungeonBarrel_openPBR_shader1_BaseColor
-    second: {fileID: 2800000, guid: 248cd853b44d1a2409251a26daa677ba, type: 3}
-  - first:
-      type: UnityEngine:Texture2D
-      assembly: UnityEngine.CoreModule
-      name: DungeonBarrel_openPBR_shader1_Metallic
-    second: {fileID: 2800000, guid: 4926db26040ad5643acfa8f10be5325a, type: 3}
-  - first:
-      type: UnityEngine:Texture2D
-      assembly: UnityEngine.CoreModule
-      name: DungeonBarrel_openPBR_shader1_Roughness
-    second: {fileID: 2800000, guid: c329fedcc85adbe468a1b7e43d8a66b5, type: 3}
+      name: openPBR_shader1
+    second: {fileID: 2100000, guid: 6cbdfdcf1f0a27347ad32e9285bfdf58, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

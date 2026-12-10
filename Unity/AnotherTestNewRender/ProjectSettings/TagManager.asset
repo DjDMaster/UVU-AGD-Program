@@ -8,6 +8,7 @@ TagManager:
   - Entrance
   - Exit
   - Enemy
+  - Collectable
   layers:
   - Default
   - TransparentFX

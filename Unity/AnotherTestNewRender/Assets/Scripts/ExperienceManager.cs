@@ -24,10 +24,7 @@ public class ExperienceManager : MonoBehaviour
 
     void Update() 
     {
-        if(Input.GetKeyDown(KeyCode.Z))
-        {
-            AddExperience(5);
-        }
+
     }
 
     public void AddExperience(int amount)
